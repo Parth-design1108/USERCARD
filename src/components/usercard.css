@@ -1,0 +1,18 @@
+.div-container{
+    background-color: rgb(220, 232, 255);
+    color: rgb(52, 9, 79);
+}
+
+.div-container h1{
+    font-size: 40px;
+}
+
+#user-img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    object-fit: cover; 
+    /* cover the entire container */
+    border-style: solid;
+    border-color: rgb(135, 44, 192);
+}
